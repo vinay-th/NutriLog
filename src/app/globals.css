@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+
+  /* The Vellum Stack - Surface hierarchy */
+  --color-surface: #faf9f6;
+  --color-surface-container-low: #f4f3f0;
+  --color-surface-container: #efeeeb;
+  --color-surface-container-high: #e9e8e5;
+  --color-surface-container-lowest: #ffffff;
+
+  /* Primary brand — Sage Green */
+  --color-primary: #3d6846;
+  --color-primary-container: #7ca982;
+  --color-primary-fixed: #bfeec3;
+  --color-on-primary: #ffffff;
+
+  /* Secondary — Warm Gold */
+  --color-secondary: #795900;
+  --color-secondary-container: #fece65;
+  --color-secondary-fixed-dim: #eec058;
+
+  /* Tertiary — Neutral warm */
+  --color-tertiary: #5e5e5f;
+  --color-on-surface: #1a1c1a;
+  --color-on-surface-variant: #414941;
+  --color-outline: #727970;
+  --color-outline-variant: #c1c9bf;
+
+  /* Semantic */
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  /* Radius */
+  --radius-card: 16px;
+  --radius-button: 10px;
+  --radius-input: 10px;
+  --radius-chip: 20px;
+  --radius-full: 9999px;
+
+  /* Ambient shadows */
+  --shadow-ambient: 0px 12px 32px rgba(26, 28, 26, 0.04);
+}
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", sans-serif;
+    --font-body: "Inter", sans-serif;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    font-weight: 400; /* Regular */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 500; /* Medium */
+    letter-spacing: -0.02em;
+    color: var(--color-on-surface);
+  }
+}
+
+@layer utilities {
+  .bg-glass {
+    background-color: rgba(244, 243, 240, 0.8);
+    backdrop-filter: blur(20px);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
